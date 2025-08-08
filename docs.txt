@@ -1,0 +1,27 @@
+gymnasium framework for rl: https://gymnasium.farama.org/introduction/create_custom_env/
+docs cruce: https://tromf.ro/tutorial.htm
+
+🎯 What skill should the agent learn?
+learn to play Cruce
+for now 1v1
+
+👀 What information does the agent need?
+cards in his hand,
+cards that were played,
+cards taken by adversary,
+cards taken by robot,
+cards shown this round in order,
+tromful,
+cine a ales tromful,
+
+🎮 What actions can the agent take?
+play a card from the hand
+licitatie la inceput
+anunt cand indeplineste anumite conditii
+
+🏆 How do we measure success?
+winning (make the points pentru care ai licitat)
+or make the other lose their point (when they liciteaza)
+
+⏰ When should episodes end?
+cand s-au terminat cartile
